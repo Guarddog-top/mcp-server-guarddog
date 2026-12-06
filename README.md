@@ -104,4 +104,5 @@ Free beta: 50 checks/day/IP, no signup. Full spec: [guarddog.top/llms.txt](https
 MIT
 
 ## Glama
+
 [![GuardDog MCP server](https://glama.ai/mcp/servers/Guarddog-top/mcp-server-guarddog/badges/score.svg)](https://glama.ai/mcp/servers/Guarddog-top/mcp-server-guarddog)
